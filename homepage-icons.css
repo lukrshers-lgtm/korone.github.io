@@ -1,0 +1,8 @@
+#navigation .homepage-nav-icon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  vertical-align: middle;
+  margin-right: 5px;
+}

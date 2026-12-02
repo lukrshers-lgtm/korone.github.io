@@ -1,0 +1,19 @@
+/* Give the signup form its own dark surface over the artwork */
+#SignUpFormContainer,
+#SignUpFormContainer > div,
+#SignUpFormContainer .signup-or-log-in,
+#SignUpFormContainer .signup-container { background: transparent !important; }
+#SignUpFormContainer .rbx-login-partial-legacy {
+  color: #e9eaf0 !important;
+  background: rgba(18, 19, 26, .91) !important;
+  border: 1px solid rgba(255,255,255,.13);
+  position: relative;
+  border-radius: 16px;
+  padding: 20px 24px 24px;
+  box-shadow: 0 16px 45px rgba(0,0,0,.3);
+  backdrop-filter: blur(7px);
+}
+#SignUpFormContainer .signup-header { color: #f3f3f7 !important; }
+@media (max-width: 767px) {
+  #SignUpFormContainer .rbx-login-partial-legacy { padding: 18px 16px 20px; }
+}

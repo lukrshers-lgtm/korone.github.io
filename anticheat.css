@@ -1,0 +1,17 @@
+/* Larger, readable anti-bot consent gate. */
+html:has(.safety-screen), body:has(.safety-screen) { min-height:100%; }
+.safety-screen { position:fixed; inset:0; z-index:2147483000; display:grid; place-items:center; padding:20px; background:#17181b; color:#d7d7d7; font-family:Arial,Helvetica,sans-serif; }
+.safety-card { width:min(460px,100%); padding:25px 27px 20px; background:#202124; border:1px solid #111216; box-shadow:0 5px 22px #0007; color:#d4d4d4; font-size:14px; line-height:1.36; }
+.safety-card h1 { margin:0 0 9px; color:#eee; text-align:center; font-size:20px; line-height:1.2; font-weight:700; }
+.safety-copy p { margin:0; }
+.safety-copy .safety-welcome { text-align:center; margin-bottom:7px; }
+.safety-copy ul { margin:10px 0 10px; padding-left:20px; }
+.safety-copy li { padding-left:1px; margin:3px 0; }
+.safety-copy .safety-agreement { border-top:1px solid #696969; padding-top:9px; margin-top:8px; }
+.safety-actions { display:flex; justify-content:center; gap:10px; margin-top:16px; }
+.safety-actions button { appearance:none; border:1px solid #494949; border-radius:0; min-width:60px; min-height:26px; padding:4px 10px; background:#626262; color:#f4f4f4; font:14px Arial,Helvetica,sans-serif; cursor:pointer; }
+.safety-actions button:hover { background:#777; }
+.safety-actions button:focus-visible { outline:2px solid #d5d5d5; outline-offset:2px; }
+.safety-denied { margin:12px 0 0; text-align:center; color:#ffb8b8; font-size:14px; }
+.safety-screen.is-hidden { display:none; }
+@media (max-width:460px) { .safety-card { padding:23px 20px 18px; font-size:14px; } .safety-card h1 { font-size:20px; } .safety-actions button { min-height:28px; font-size:12px; } }

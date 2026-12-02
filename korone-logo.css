@@ -1,0 +1,8 @@
+.rbx-navbar-header .navbar-brand .korone-logo {
+  display: block;
+  width: 112px;
+  max-width: 112px;
+  height: auto;
+  max-height: 42px;
+  object-fit: contain;
+}

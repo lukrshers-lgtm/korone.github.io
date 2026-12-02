@@ -1,0 +1,53 @@
+/* Korone Reborn dark theme */
+:root { color-scheme: dark; }
+html, body, #rbx-body { background: #111217 !important; color: #e8e9f0 !important; }
+body { background-color: #111217 !important; }
+a, .navbar a, .text-footer-nav { color: #b9b4ff; }
+a:hover, .navbar a:hover { color: #dedbff; }
+.navbar-landing, .navbar-fixed-top, .navbar-landing .container { background-color: #191a22 !important; }
+.navbar-landing { border-bottom: 1px solid #2a2c37 !important; box-shadow: 0 3px 16px #0004; }
+.navbar-landing .navbar-nav > li > a, .navbar-landing .navbar-link { color: #c5c7d2 !important; }
+.navbar-landing .navbar-nav > li > a:hover { color: #fff !important; background: #252630 !important; }
+.navbar-toggle { color: #eee !important; background: #292b36 !important; border-color: #444652 !important; }
+#RollerContainer { color: #fff; }
+#WhatsRobloxContainer, #DeviceSection { background: #171920 !important; color: #e6e7ed !important; }
+#WhatIsRobloxTextBg { background: #20222cdd !important; color: #f0f0f5 !important; border-radius: 12px; }
+#SignUpFormContainer, .signup-container, .rbx-login-partial-legacy { color: #e7e8ef !important; }
+.signup-header, #SignUpFormContainer h1, #SignUpFormContainer h2, #SignUpFormContainer h3,
+#WhatsRobloxContainer h1, #WhatsRobloxContainer h2, #DeviceSection h1, #DeviceSection h2,
+#RobloxDeviceText, .legal-text-container, .text-footer-nav { color: #e3e4ec !important; }
+.form-control, .input-field, .form-control.fake-input-lg, select, textarea, input[type="text"], input[type="password"] {
+  color: #f1f1f5 !important; background-color: #22242d !important; border-color: #41434f !important;
+}
+.form-control::placeholder, input::placeholder { color: #989baa !important; }
+.form-control:focus, .input-field:focus { border-color: #8278f5 !important; box-shadow: 0 0 0 2px #8278f533 !important; }
+.rbx-select-group select { background: #22242d !important; color: #eee !important; }
+.gender-circle { background-color: #292b36 !important; border-color: #515360 !important; }
+.gender-circle.selected-gender { border-color: #8378f3 !important; box-shadow: 0 0 0 2px #8378f355 !important; }
+.modal-content, .modal-header, .modal-body, .modal-footer { color: #e8e9f0 !important; background: #20222b !important; border-color: #3b3d48 !important; }
+.btn-default { color: #e6e7ed !important; background: #30323d !important; border-color: #50525d !important; }
+footer.container-footer, .container-footer .footer { background: #111217 !important; color: #aeb0bd !important; border-color: #30313b !important; }
+hr { border-color: #373943 !important; }
+
+/* Games homepage surfaces */
+#wrap, #header, #header .container-fluid, #navigation, #navigation .rbx-scrollbar,
+#GamesPageRightColumn, #GamesPageRightColumnSidebar, #GamesPageLeftColumn,
+#GamesListsContainer, .games-page-lists-container, .games-list-container,
+.games-page-filters, .games-page-filter, .games-list-header, .games-list,
+.games-page-right-sidebar, .games-page-search, .dropdown-menu, .rbx-popover-content {
+  background-color: #111217 !important;
+  color: #e8e9f0 !important;
+}
+#header, .rbx-header { background-color: #191a22 !important; border-color: #2a2c37 !important; }
+#header .container-fluid { background-color: #191a22 !important; }
+#navigation { border-right: 1px solid #292b35 !important; }
+#navigation a, #header .nav-menu-title, #header .rbx-menu-item { color: #c5c7d2 !important; }
+#navigation a:hover, #header .nav-menu-title:hover, #header .rbx-menu-item:hover { color: #fff !important; background-color: #252630 !important; }
+.games-list-header h3, .games-page-filters, .games-page-filter, .games-filter-changer,
+.games-page-right-sidebar, #GamesPageRightColumn, #GamesPageLeftColumn { color: #e8e9f0 !important; }
+.games-page-filters, .games-page-filter, .games-list-header, .games-list-container { border-color: #30313b !important; }
+#GamesPageSearch input, #searchbox, #navbar-search-input { color: #f1f1f5 !important; background: #22242d !important; border-color: #41434f !important; }
+#GamesPageSearch input::placeholder, #navbar-search-input::placeholder { color: #989baa !important; }
+.rbx-popover-content .dropdown-menu, .dropdown-menu { background-color: #20222b !important; border-color: #3b3d48 !important; }
+.dropdown-menu a, .dropdown-menu li, .rbx-popover-content a { color: #d5d6df !important; }
+.games-list-container .games-list-header h3, .natural-disaster-title { color: #f3f4fa !important; }

@@ -1,0 +1,9 @@
+/* The original Roblox stylesheet sized its logo for a square icon.
+   Korone Reborn is a wide wordmark, so give the navbar logo its natural proportions. */
+.navbar-brand img.robloxLogo {
+  width: 112px !important;
+  max-width: 112px !important;
+  height: auto !important;
+  max-height: 38px !important;
+  object-fit: contain;
+}

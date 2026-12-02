@@ -1,0 +1,76 @@
+/* Featured game link */
+#GamesListContainer1 { display: block !important; }
+#GamesListContainer1 .natural-disaster-card {
+  display: inline-block;
+  float: none;
+  vertical-align: top;
+  width: 170px;
+  margin: 8px 12px 14px;
+  padding: 0;
+  list-style: none;
+}
+#GamesListContainer1 .natural-disaster-card > a {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+#GamesListContainer1 .natural-disaster-thumb {
+  height: 112px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 8px;
+  color: #fff;
+  background: linear-gradient(145deg, #9eddf0, #4e87c8 54%, #29355f);
+  box-shadow: inset 0 0 0 1px #ffffff26;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+#GamesListContainer1 .natural-disaster-thumb::before,
+#GamesListContainer1 .natural-disaster-thumb::after {
+  content: "";
+  position: absolute;
+  width: 95px;
+  height: 34px;
+  border-radius: 40px;
+  background: #f5f7fbcc;
+  left: -8px;
+  top: 19px;
+  box-shadow: 24px -13px 0 2px #f5f7fbcc, 48px 1px 0 #f5f7fbcc;
+}
+#GamesListContainer1 .natural-disaster-thumb::after {
+  left: auto;
+  right: -28px;
+  top: 55px;
+  transform: scale(.78);
+}
+#GamesListContainer1 .natural-disaster-thumb span {
+  position: relative;
+  z-index: 1;
+  font-size: 48px;
+  filter: drop-shadow(0 4px 5px #1c254b77);
+}
+#GamesListContainer1 .natural-disaster-thumb i {
+  position: absolute;
+  z-index: 2;
+  right: 39px;
+  top: 39px;
+  color: #ffe67a;
+  font-size: 25px;
+  font-style: normal;
+  text-shadow: 0 2px 6px #28335a;
+}
+#GamesListContainer1 .natural-disaster-title {
+  padding: 8px 1px 0;
+  color: #f3f4fa;
+  font-size: 14px;
+  font-weight: 600;
+}
+#GamesListContainer1 .natural-disaster-card > a:hover .natural-disaster-thumb {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px #0003;
+}
+@media (max-width: 500px) {
+  #GamesListContainer1 .natural-disaster-card { width: 145px; margin: 6px 8px 12px; }
+  #GamesListContainer1 .natural-disaster-thumb { height: 100px; }
+}
